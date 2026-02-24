@@ -36,12 +36,24 @@ const default_folder_json = `
                 "url": "https://facebook.com/"
             },
             {
+                "name": "Bluesky",
+                "url": "https://bluesky.com/"
+            },
+            {
                 "name": "TikTok",
                 "url": "https://tiktok.com/"
             },
             {
                 "name": "Twitch",
                 "url": "https://twitch.tv/"
+            },
+            {
+                "name": "Mastodon",
+                "url": "https://mastodon.social/explore"
+            },
+            {
+                "name": "VKontakte",
+                "url": "https://vkontakte.com"
             },
             {
                 "name": "BeoBuild.rs",
@@ -112,6 +124,10 @@ const default_folder_json = `
             {
                 "name": "Outlook",
                 "url": "https://outlook.com"
+            },
+            {
+                "name": "Microsoft Office",
+                "url": "https://m365.cloud.microsoft/apps/"
             },
             {
                 "name": "Microsoft Copilot",

@@ -143,7 +143,7 @@ a {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     align-items: center;
-    width: 190px;
+    width: 210px;
 }
 
 .widget-row-1 .weather-widget .info .degrees h1 {
@@ -175,7 +175,7 @@ a {
 .widget-row-1 .weather-widget img.condition-icon {
     position: absolute;
     top: 0;
-    left: 150px;
+    left: 170px;
     height: 100%;
     width: 200px;
     object-fit: contain;
@@ -302,6 +302,7 @@ a {
 
 .app-folder-preview-cont .app-grid {
     overflow-y: auto;
+    height:100%;
 }
 
 .app-folder-preview-cont .app-grid::-webkit-scrollbar {
