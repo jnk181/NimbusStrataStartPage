@@ -287,7 +287,7 @@ a {
     transition: all 0.2s ease;
 }
 
-.app-folder-preview-cont .app-grid {
+.app-folder-preview-cont .app-grid-cont {
     max-width: 730px;
     max-height: 460px;
     height: calc(100% - 70px);
@@ -298,6 +298,9 @@ a {
     border-radius: 5px;
     box-sizing: border-box;
     padding: 15px;
+}
+
+.app-folder-preview-cont .app-grid {
     overflow-y: auto;
 }
 
@@ -352,6 +355,7 @@ a {
 .app-folder-preview-cont .app-grid .app-item-cont {
     display: inline-block;
     margin-right: 13px;
+    text-align: center;
 }
 
 .app-folder-preview-cont .app-grid .app-item {
@@ -371,6 +375,7 @@ a {
 
 .app-folder-preview-cont .app-grid .app-item img.icon {
     width: 72px;
+    height: 72px;
     margin-bottom: 4px;
 }
 
@@ -412,17 +417,42 @@ a {
         width: calc(100% - 30px);
     }
 
-    .app-folder-preview-cont .app-grid {
+    .app-folder-preview-cont .app-grid-cont {
         width: calc(100% - 30px);
-        align-items: center;
-        justify-content: center;
+    }
+
+    .app-folder-preview-cont .app-grid {
         display: grid;
-        grid-template-columns: repeat(4, auto);
-        padding: 10px;
-        justify-content: space-between;
+        grid-template-columns: repeat(4, 25%);
     }
 
     .app-folder-preview-cont .app-grid .app-item-cont {
         margin: 0;
+    }
+
+    .app-item {
+        margin:0;
+    }
+
+    .widget-row-1 .clock-widget {
+        padding:0;
+        height:100%;
+    }
+
+    .widget-row-1 {
+        height:120px;
+    }
+
+    .widget-row-1 .clock-widget img {
+        height:100%;
+        object-fit: contain;
+    }
+
+    .browser-title-header {
+        height:30px;
+    }
+
+    .browser-title-header img.icon {
+        height:30px;
     }
 }
