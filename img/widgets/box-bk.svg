@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="72"
+   height="72"
+   viewBox="0 0 72 72"
+   fill="none"
+   version="1.1"
+   id="svg41"
+   sodipodi:docname="box-bk.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <sodipodi:namedview
+     id="namedview43"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="8"
+     inkscape:cx="51.25"
+     inkscape:cy="35.9375"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="41"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g6" />
+  <foreignObject
+     x="-4.9"
+     y="-4.9"
+     width="81.8"
+     height="81.8">
+    <xhtml:div
+       style="backdrop-filter:blur(2.95px);clip-path:url(#bgblur_0_1_16_clip_path);height:100%;width:100%" />
+  </foreignObject>
+  <g
+     filter="url(#filter0_d_1_16)"
+     data-figma-bg-blur-radius="5.9"
+     id="g6"
+     style="opacity:1">
+    <rect
+       x="1"
+       y="1"
+       width="70"
+       height="70"
+       rx="12"
+       fill="url(#paint0_linear_1_16)"
+       fill-opacity="0.71"
+       shape-rendering="crispEdges"
+       id="rect2"
+       style="stroke:none;opacity:1" />
+    <rect
+       x="1.5"
+       y="1.5"
+       width="69"
+       height="69"
+       rx="11.5"
+       stroke="#6F7D6C"
+       shape-rendering="crispEdges"
+       id="rect4"
+       style="stroke:#b9dab0;stroke-opacity:1" />
+  </g>
+  <defs
+     id="defs39">
+    <filter
+       id="filter0_d_1_16"
+       x="-4.9"
+       y="-4.9"
+       width="81.8"
+       height="81.8"
+       filterUnits="userSpaceOnUse"
+       color-interpolation-filters="sRGB">
+      <feFlood
+         flood-opacity="0"
+         result="BackgroundImageFix"
+         id="feFlood8" />
+      <feColorMatrix
+         in="SourceAlpha"
+         type="matrix"
+         values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+         result="hardAlpha"
+         id="feColorMatrix10" />
+      <feMorphology
+         radius="1"
+         operator="dilate"
+         in="SourceAlpha"
+         result="effect1_dropShadow_1_16"
+         id="feMorphology12" />
+      <feOffset
+         id="feOffset14" />
+      <feComposite
+         in2="hardAlpha"
+         operator="out"
+         id="feComposite16" />
+      <feColorMatrix
+         type="matrix"
+         values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.74 0"
+         id="feColorMatrix18" />
+      <feBlend
+         mode="normal"
+         in2="BackgroundImageFix"
+         result="effect1_dropShadow_1_16"
+         id="feBlend20" />
+      <feBlend
+         mode="normal"
+         in="SourceGraphic"
+         in2="effect1_dropShadow_1_16"
+         result="shape"
+         id="feBlend22" />
+    </filter>
+    <clipPath
+       id="bgblur_0_1_16_clip_path"
+       transform="translate(4.9 4.9)">
+      <rect
+         x="1"
+         y="1"
+         width="70"
+         height="70"
+         rx="12"
+         id="rect25" />
+    </clipPath>
+    <linearGradient
+       id="paint0_linear_1_16"
+       x1="36"
+       y1="1"
+       x2="36"
+       y2="71"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#4A4A4A"
+         stop-opacity="0.86"
+         id="stop28"
+         offset="0"
+         style="stop-color:#4a4a4a;stop-opacity:0;" />
+      <stop
+         offset="0.182692"
+         stop-color="#414141"
+         stop-opacity="0.873548"
+         id="stop30" />
+      <stop
+         offset="0.423077"
+         stop-color="#252525"
+         stop-opacity="0.92"
+         id="stop32" />
+      <stop
+         offset="0.76442301"
+         stop-color="#090909"
+         stop-opacity="0.89749"
+         id="stop34"
+         style="stop-color:#090909;stop-opacity:1;" />
+      <stop
+         offset="1"
+         stop-color="#373737"
+         stop-opacity="0.890577"
+         id="stop36"
+         style="stop-color:#373737;stop-opacity:0.81461453;" />
+    </linearGradient>
+  </defs>
+</svg>

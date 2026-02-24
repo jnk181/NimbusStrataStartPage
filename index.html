@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internet</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/index.js" defer></script>
+</head>
+
+<body>
+    <div id="background" class="fadein">
+    </div>
+    <div class="app-folder-preview-cont invisible">
+        <div class="header"><button onclick="closeFolderPreview()"><img src="./img/icons/back.png"></button><span class="label">Folder</span></div>
+        <div class="app-grid">
+            <a class="app-item-cont template" href="javascript:void(0);"><div class="app-item">
+                <img class="icon" src="./img/icons/orb.png">
+                <span class="title">App</span>
+            </div></a>
+        </div>
+    </div>
+    <div class="main-section-cont">
+        <div class="browser-title-header fadein">
+            <img class="icon" src="./img/icons/internet.png">
+            <span class="title">Internet</span>
+        </div>
+        <div class="widget-row-1">
+            <div class="clock-widget">
+                <img class="face" src="./img/widgets/clock/nimbus_strata/face-bk.png">
+                <img class="hour" src="./img/widgets/clock/nimbus_strata/arrow-hour.png">
+                <img class="min" src="./img/widgets/clock/nimbus_strata/arrow-min.png">
+                <img class="sec" src="./img/widgets/clock/nimbus_strata/arrow-sec.png">
+            </div>
+            <div class="weather-widget">
+                <div class="info fadein">
+                    <h2>Town</h2>
+                    <span class="condition">Condition</span>
+                    <div class="degrees">
+                        <h1>0°C</h1>
+                        <span class="min">0°C</span>
+                        <span class="max">0°C</span>
+                    </div>
+                    <span class="precipitation">Precipitation: <span class="value">0</span>%</span>
+                    <h3>Monday, January 1st, 1970</h3>
+                </div>
+                <img class="condition-icon fadein" src="./img/weather/1.png">
+                <img class="provider-icon fadein" src="./img/icons/open-meteo.png">
+            </div>
+        </div>
+        <div class="search-bar-cont">
+            <form action="https://www.google.com/search" method="GET"><input name="q" type="input" id="googleSearch" placeholder="Search"></form>
+            <img class="icon" src="./img/icons/search.png">
+        </div>
+        <div class="app-folders">
+            <div class="app-folder template" data-foldername="Folder" onclick="openAppFolder(this)">
+                <div class="icons">
+                    <!-- <img class="icon" src="./img/icons/orb.png"> -->
+                </div>
+                <div class="label-cont">
+                    <span>Folder</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
