@@ -438,7 +438,7 @@ function initializeClock() {
 }
 
 async function getLocationByIP() {
-    const IP_API_URL = 'http://ip-api.com/json/';
+    const IP_API_URL = 'https://ip-api.com/json/';
 
     try {
         const response = await fetch(IP_API_URL);
@@ -634,7 +634,7 @@ async function updateWeather(lat = 50, long = 20) {
     try {
         loc_data = await getLocationByIP();
     } catch (error) {
-        loc_data = { latitude: weather_configs.latitude, longitude: weather_configs.longitude, city: "", country: "" };
+        loc_data = { latitude: 30, longitude: 30, city: "", country: "" };
     }
 
     //console.log(loc_data)

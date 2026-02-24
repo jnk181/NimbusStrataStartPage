@@ -302,7 +302,7 @@ a {
 
 .app-folder-preview-cont .app-grid {
     overflow-y: auto;
-    height:100%;
+    max-height:100%;
 }
 
 .app-folder-preview-cont .app-grid::-webkit-scrollbar {
