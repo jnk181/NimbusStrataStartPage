@@ -53,7 +53,7 @@ const default_folder_json = `
             },
             {
                 "name": "VKontakte",
-                "url": "https://vkontakte.com"
+                "url": "https://vk.com"
             },
             {
                 "name": "BeoBuild.rs",
